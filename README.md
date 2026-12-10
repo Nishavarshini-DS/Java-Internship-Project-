@@ -1,4 +1,4 @@
-# Smart Library Management System
+# Smart Library & book circulation management system 
 
 A menu-driven Java console application for managing books, library members, and book issue/return activities.
 
